@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine?</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 30px;
+      margin: 10px;
+      cursor: pointer;
+      background: white;
+      color: #ff4f81;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <div>
+    <h1>Will you be my Valentine? 💘</h1>
+
+    <button onclick="goNext()">Yes</button>
+    <button onclick="goNext()">Yes ofc 💕</button>
+  </div>
+
+  <script>
+    function goNext() {
+      window.location.href = "note.html";
+    }
+  </script>
+
+</body>
+</html>
